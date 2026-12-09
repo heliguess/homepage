@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>April🍎</title>
+<script>(function(){var t=["green","blue","grey","purple"];document.documentElement.dataset.theme=t[Math.floor(Math.random()*t.length)]})()</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" id="favicon" href="assets/avatar.png">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<main class="card">
+  <header class="top">
+  <div class="id">
+  <button class="avatar" id="avatar" type="button" aria-label="Change color scheme">
+    <img class="avatar-default" src="assets/avatar.png" alt="me!">
+    <img class="avatar-blue" src="assets/ryo.jpg" alt="me!">
+    <img class="avatar-grey" src="assets/izutsumi.png" alt="me!">
+    <img class="avatar-purple" src="assets/muffet.png" alt="me!">
+  </button>
+  <div class="who">
+    <h1>April🍎</h1>
+    <p class="tag">cat-like creature of sorts.</p>
+  </div>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button class="tab" role="tab" id="tab-about" aria-controls="about" aria-selected="true" type="button">About me</button>
+    <button class="tab" role="tab" id="tab-projects" aria-controls="projects" aria-selected="false" type="button">Projects</button>
+    <button class="tab" role="tab" id="tab-credits" aria-controls="credits" aria-selected="false" type="button">Extra</button>
+  </nav>
+  </header>
+
+  <section class="panel" id="about" role="tabpanel" aria-labelledby="tab-about">
+  <div class="intro">
+    <div class="intro-text">
+    <p class="bio">hi, i'm <span class="bold">April</span>!, i write bad code and even worse websites
+      <br>i play a lot of deadlock and design content for the worst game of all time (rotmg)
+      <br><br>i mainly do web stuff! make sure to check out my projects
+      <br>for contact dm me anywhere, i try to always reply quickly
+    </p>
+    </div>
+    <div class="np-wrap">
+    <h2 class="np-title" id="np-title">Stalk my music</h2>
+    <aside class="np" id="np" aria-labelledby="np-title" aria-live="polite">
+      <div class="np-cover">
+        <i class="fa-solid fa-music" aria-hidden="true"></i>
+        <img id="np-img" alt="" hidden>
+      </div>
+      <div class="np-body">
+        <p class="np-status"><span class="eq" id="np-eq" hidden><span></span><span></span><span></span></span><span id="np-status">Music</span></p>
+        <a class="np-track" id="np-track" href="https://listenbrainz.org/user/heliguess/" target="_blank">Loading…</a>
+        <p class="np-artist" id="np-artist"></p>
+      </div>
+    </aside>
+    </div>
+  </div>
+
+  <div class="facts-wrap">
+    <h2 class="facts-title">Here's some incredibly<br>boring information about me:</h2>
+    <dl class="facts">
+      <div class="fact"><dt>Names</dt><dd>April/Heli/Apple</dd></div>
+      <div class="fact"><dt>Age</dt><dd>20 <span class="tip tip-text" tabindex="0" data-birthday="02-16"><span class="grey">(02/16)</span></span></dd></div>
+      <div class="fact"><dt>Pronouns</dt><dd>they/she
+        <span class="tip" tabindex="0" data-tip="Non-binary"><svg class="flag" width="1em" height="1em" viewBox="0 0 36 36" role="img" aria-label="Non-binary flag"><path fill="#FFF433" d="M0 9c0-2.209 1.791-4 4-4h28c2.209 0 4 1.791 4 4V11.6H0z"/><path fill="#FFFFFF" d="M0 11.5h36v6.6H0z"/><path fill="#9B59D0" d="M0 18h36v6.6H0z"/><path fill="#2D2D2D" d="M36 27c0 2.209-1.791 4-4 4H4c-2.209 0-4-1.791-4-4V24.5h36z"/></svg></span>
+        <span class="tip" tabindex="0" data-tip="Genderfluid"><svg class="flag" width="1em" height="1em" viewBox="0 0 36 36" role="img" aria-label="Genderfluid flag"><path fill="#ff75a2" d="M0 9c0-2.209 1.791-4 4-4h28c2.209 0 4 1.791 4 4V10.3H0z"/><path fill="#f5f5f5" d="M0 10.2h36v5.3H0z"/><path fill="#be18d6" d="M0 15.4h36v5.3H0z"/><path fill="#2c2c2c" d="M0 20.6h36v5.3H0z"/><path fill="#333ebd" d="M36 27c0 2.209-1.791 4-4 4H4c-2.209 0-4-1.791-4-4V25.8h36z"/></svg></span>
+        <span class="tip" tabindex="0" data-tip="Trans"><svg class="flag" width="1em" height="1em" viewBox="0 0 36 36" role="img" aria-label="Trans flag"><path fill="#5BCEFA" d="M0 27c0 2.209 1.791 4 4 4h28c2.209 0 4-1.791 4-4v-1.3H0V27z"/><path fill="#F5A9B8" d="M.026 20.5L0 25.8h36v-5.3z"/><path fill="#EEE" d="M0 15.3h36v5.3H0z"/><path fill="#F5A9B8" d="M0 9.902h36V15.4H0z"/><path fill="#5BCEFA" d="M36 9c0-2.209-1.791-4-4-4H4C1.791 5 0 6.791 0 9v1.2h36V9z"/></svg></span>
+        </dd>
+      </div>
+      <div class="fact"><dt>Country</dt><dd>Spain <span class="tip tip-text" tabindex="0" data-timezone="Europe/Madrid" data-tip="Europe/Madrid"><span class="grey">(UTC+1)</span></span></dd></div>
+      <div class="fact"><dt>Languages</dt><dd>EN <span class="tip" tabindex="0" data-tip="English"><svg class="flag" width="1em" height="1em" viewBox="0 0 36 36" role="img" aria-label="EN flag"><path fill="#00247D" d="M0 9.059V13h5.628zM4.664 31H13v-5.837zM23 25.164V31h8.335zM0 23v3.941L5.63 23zM31.337 5H23v5.837zM36 26.942V23h-5.631zM36 13V9.059L30.371 13zM13 5H4.664L13 10.837z"/><path fill="#CF1B2B" d="M25.14 23l9.712 6.801c.471-.479.808-1.082.99-1.749L28.627 23H25.14zM13 23h-2.141l-9.711 6.8c.521.53 1.189.909 1.938 1.085L13 23.943V23zm10-10h2.141l9.711-6.8c-.521-.53-1.188-.909-1.937-1.085L23 12.057V13zm-12.141 0L1.148 6.2C.677 6.68.34 7.282.157 7.949L7.372 13h3.487z"/><path fill="#EEE" d="M36 21H21v10h2v-5.836L31.335 31H32c1.117 0 2.126-.461 2.852-1.199L25.14 23h3.487l7.215 5.052c.093-.337.158-.686.158-1.052v-.058L30.369 23H36v-2zM0 21v2h5.63L0 26.941V27c0 1.091.439 2.078 1.148 2.8l9.711-6.8H13v.943l-9.914 6.941c.294.07.598.116.914.116h.664L13 25.163V31h2V21H0zM36 9c0-1.091-.439-2.078-1.148-2.8L25.141 13H23v-.943l9.915-6.942C32.62 5.046 32.316 5 32 5h-.663L23 10.837V5h-2v10h15v-2h-5.629L36 9.059V9zM13 5v5.837L4.664 5H4c-1.118 0-2.126.461-2.852 1.2l9.711 6.8H7.372L.157 7.949C.065 8.286 0 8.634 0 9v.059L5.628 13H0v2h15V5h-2z"/><path fill="#CF1B2B" d="M21 15V5h-6v10H0v6h15v10h6V21h15v-6z"/></svg></span> / ES <span class="tip" tabindex="0" data-tip="Spanish"><svg class="flag" width="1em" height="1em" viewBox="0 0 36 36" role="img" aria-label="ES flag"><path fill="#C60A1D" d="M36 27c0 2.209-1.791 4-4 4H4c-2.209 0-4-1.791-4-4V9c0-2.209 1.791-4 4-4h28c2.209 0 4 1.791 4 4v18z"/><path fill="#FFC400" d="M0 12h36v12H0z"/><path fill="#EA596E" d="M9 17v3c0 1.657 1.343 3 3 3s3-1.343 3-3v-3H9z"/><path fill="#F4A2B2" d="M12 16h3v3h-3z"/><path fill="#DD2E44" d="M9 16h3v3H9z"/><ellipse fill="#EA596E" cx="12" cy="14.5" rx="3" ry="1.5"/><ellipse fill="#FFAC33" cx="12" cy="13.75" rx="3" ry=".75"/><path fill="#99AAB5" d="M7 16h1v7H7zm9 0h1v7h-1z"/><path fill="#66757F" d="M6 22h3v1H6zm9 0h3v1h-3zm-8-7h1v1H7zm9 0h1v1h-1z"/></svg></span></dd></div>
+      <div class="fact"><dt>Favorite game</dt><dd>Deadlock <span class="tip" id="dl-open" role="button" tabindex="0" aria-expanded="false" aria-controls="dl-panel" data-tip="I fucking hate this game"><img class="flag" src="assets/deadlock.png"></span></dd></div>
+    </dl>
+    <div class="links-wrap">
+    <h2 class="links-title">Want to talk? Here's<br>where you can find me:</h2>
+    <ul class="links">
+      <li><a class="link" href="https://x.com/Heliguess" target="_blank"><i class="fa-brands fa-twitter" aria-hidden="true"></i><span>Twitter<small>@Heliguess</small></span></a></li>
+      <li><a class="link" href="https://bsky.app/profile/helicoptero.bsky.social" target="_blank"><i class="fa-brands fa-bluesky" aria-hidden="true"></i><span>BlueSky<small>@helicoptero.bsky.social</small></span></a></li>
+      <li><button class="link" type="button" data-copy="helicoptero"><i class="fa-brands fa-discord" aria-hidden="true"></i><span>Discord<small>@helicoptero</small></span></button></li>
+      <li><button class="link" type="button" data-copy="@heli:mona.cat"><i class="fa-brands fa-matrix" aria-hidden="true"></i><span>Matrix<small>@heli:mona.cat</small></span></button></li>
+      <li><a class="link" href="https://github.com/heliguess" target="_blank"><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub<small>heliguess</small></span></a></li>
+      <li><a class="link" href="https://steamcommunity.com/id/helicoptero" target="_blank"><i class="fa-brands fa-steam" aria-hidden="true"></i><span>Steam<small>apple</small></span></a></li>
+    </ul>
+    </div>
+    <aside class="dl" id="dl-panel" aria-label="My Deadlock profile">
+      <div class="dl-corner" aria-hidden="true"><img src="assets/Ivy_Render.png" alt=""></div>
+      <div class="dl-top">
+        <div class="dl-head">
+          <p class="dl-eyebrow">My Deadlock profile</p>
+          <h2 id="dl-name">...</h2>
+          <div class="dl-rank-row">
+            <p class="dl-rank" id="dl-rank">…</p>
+            <img class="dl-rank-icon" src="assets/Ritualist.png" alt="">
+          </div>
+        </div>
+        <p class="dl-status" id="dl-status">Loading…</p>
+        <dl class="dl-grid" id="dl-grid" hidden>
+          <div><dt>Matches</dt><dd id="dl-matches"></dd></div>
+          <div><dt>Wins</dt><dd id="dl-wins"></dd></div>
+          <div><dt>Win rate</dt><dd id="dl-rate"></dd></div>
+        </dl>
+      </div>
+      <h3 id="dl-heroes-title" hidden>Most played heroes</h3>
+      <ul class="dl-heroes" id="dl-heroes"></ul>
+      <p class="dl-foot"><a href="https://statlocker.gg/profile/1135778722" target="_blank" rel="noopener">Full profile on Statlocker</a><small id="dl-updated"></small></p>
+    </aside>
+  </div>
+  </section>
+
+  <section class="panel" id="projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
+  <h2>I have a degree in webdev and I'm not afraid to use it:</h2>
+  <ul class="stack">
+    <li><a class="btn" href="https://skyblock.cat/" target="_blank"><img class="btn-icon" src="assets/skyblockle.png" alt=""><span><strong class="btn-name">Skyblockle</strong><small>A daily Hypixel SkyBlock guessing game</small></span></a></li>
+    <li><a class="btn" href="https://skyguessr.skyblock.cat/" target="_blank"><img class="btn-icon" src="assets/skyguessr.png" alt=""><span><strong class="btn-name">SkyGuessr</strong><small>GeoGuessr, but on Hypixel SkyBlock's map</small></span></a></li>
+    <li><a class="btn" href="https://mrrp.meowdd.ing/" target="_blank"><img class="btn-icon" src="assets/mrrp.png" alt=""><span><strong class="btn-name">M.R.R.P.</strong><small>Hypixel SkyBlock resourcepack explorer</small></span></a></li>
+    <li><a class="btn" href="https://tooltip.skyblock.cat/" target="_blank"><img class="btn-icon" src="assets/tooltip.png" alt=""><span><strong class="btn-name">SkyBlock Tooltip Maker</strong><small>Hypixel SkyBlock tooltip creator</small></span></a></li>
+  </ul>
+  </section>
+
+  <section class="panel" id="credits" role="tabpanel" aria-labelledby="tab-credits" hidden>
+  <div class="credits-layout">
+    <div class="credits-text">
+      <h2>Credits</h2>
+      <p class="bio">
+        <span class="bold">Muffet Profile Picture:</span> <a href="https://x.com/DuckyMowo/status/2116582729063997638" target="_blank">DuckyMowo</a><br>
+        <span class="bold">Muffet Background:</span> ??? uncredited in every post<br>
+        <span class="bold">Ryo Background:</span> <a href="https://x.com/ddhhufbju/status/1598524211181817857" target="_blank">shinnasuka025</a>
+        <br><br>
+        <span class="bold">Color palette</span> from <a href="https://catppuccin.com/" target="_blank" class="bold">Catppuccin</a>
+      </p>
+
+      <h2>Testimonials</h2>
+      <p class="bio">blehhh :P</p>
+    </div>
+
+    <div class="moodboard" aria-label="Art I like">
+      <a href="https://x.com/DuckyMowo/status/2119989211021578536" target="_blank" rel="noopener"><img src="assets/moodboard/01.png" alt="" loading="lazy"></a>
+      <a href="https://x.com/MrPilo28/status/2123276567472156734" target="_blank" rel="noopener"><img src="assets/moodboard/02.jpg" alt="" loading="lazy"></a>
+      <a href="https://x.com/Akiko_oc/status/2124199860291403938" target="_blank" rel="noopener"><img src="assets/moodboard/03.png" alt="" loading="lazy"></a>
+      <a href="https://x.com/sainnetry/status/2129983465223528814" target="_blank" rel="noopener"><img src="assets/moodboard/05.jpg" alt="" loading="lazy"></a>
+      <a href="https://x.com/Hlappy3/status/2129274676631453743" target="_blank" rel="noopener"><img src="assets/moodboard/04.png" alt="" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script src="script.js" type="module"></script>
+</body>
+</html>
